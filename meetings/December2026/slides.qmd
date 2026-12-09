@@ -49,7 +49,7 @@ Join or start a small group for anyone interested in AI in measurement and educa
 
 Browse the groups below and click Join. The group leader will get your contact information and reach out about meetings. If you don't see a group that fits, create your own and become its leader.
 
-**Sign up / learn more:** [NCME AIME Small Groups](https://script.google.com/macros/s/AKfycbyh4aCPU-EqgZfecM95zIJkZj02u8rjR5BhUlahG-eWJHRjgGLFjjBAHPOHJY0CB1l9/exec)
+**Sign up / learn more:** [AIME Small Groups](https://script.google.com/macros/s/AKfycbyh4aCPU-EqgZfecM95zIJkZj02u8rjR5BhUlahG-eWJHRjgGLFjjBAHPOHJY0CB1l9/exec)
 
 <!-- TODO: add the group names, meeting cadence, and leads once confirmed. -->
 
@@ -87,8 +87,8 @@ Navvy gives K–12 students feedback on their writing by highlighting spans with
 - The span model never sees grade level
 - A small **calibration layer** is fit on top of it to adjust for grade
 - Tested on a hybrid set:
-    - A small hand-annotated sample from four grades
-    - Additional essays labeled by an LLM judge anchored on the human spans
+  - A small hand-annotated sample from four grades
+  - Additional essays labeled by an LLM judge anchored on the human spans
 - Results are reported for each part separately and combined
 
 # Additional SIG Updates & Calls for Participation

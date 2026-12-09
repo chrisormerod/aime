@@ -16,6 +16,12 @@ Interested in joining us? The signup form is managed through the NCME community 
 
 For any additional information regarding this SIGIMIE, please contact a member of the leadership team.
 
+::: {.callout-note title="Small Groups"}
+Join or start a small group for anyone interested in AI in measurement and education. Students, researchers, and professionals at any career stage are welcome.
+
+**Sign up / learn more:** [AIME Small Groups](https://script.google.com/macros/s/AKfycbyh4aCPU-EqgZfecM95zIJkZj02u8rjR5BhUlahG-eWJHRjgGLFjjBAHPOHJY0CB1l9/exec)
+:::
+
 ::: {.callout-note title="Give a talk at AIME"}
 Want to present in the AIME speaker series? Graduate students and early career researchers are especially welcome. [**Submit a talk proposal**](https://script.google.com/macros/s/AKfycbwNLFSFWntEabvQNrefPWT2yakkUIlFHD3QrqzKOQfBJ7jPhO76EcV0ZvN0SFH34-do/exec) or read the [speaker guidelines](guidelines.html).
 :::
