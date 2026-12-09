@@ -176,43 +176,6 @@
 <p><strong>Presented by:</strong> Justin Barber and Michael Hemenway, Pearson</p>
 <p><strong>Hosted by:</strong> Artificial Intelligence in Measurement &amp; Education (AIME) SIGIMIE</p>
 </section>
-<section id="the-problem-convention-error-feedback-in-navvy" class="slide level2 smaller">
-<h2>The Problem: Convention-Error Feedback in Navvy</h2>
-<p>Navvy gives K–12 students feedback on their writing by highlighting spans with convention errors. This talk covers three span types:</p>
-<ul>
-<li>Run-ons</li>
-<li>Fragments</li>
-<li>Comma errors</li>
-</ul>
-<p><strong>Constraints</strong></p>
-<ul>
-<li>Licensing, cost, and latency keep us from serving a frontier LLM directly</li>
-<li>No human-labeled spans were available to train on</li>
-<li><strong>Approach:</strong> use an LLM to make the labels, then distill them into a small model</li>
-</ul>
-</section>
-<section id="question-1-can-we-find-the-errors" class="slide level2 smaller">
-<h2>Question 1: Can We Find the Errors?</h2>
-<ul>
-<li>A frontier LLM labeled error sentences and comma sites in <strong>4,880 essays</strong> (grades 3–8) under a fixed taxonomy</li>
-<li>A human annotator reviewed a sample to check the LLM as a rater</li>
-<li>A <strong>ModernBERT</strong> model was finetuned on the LLM labels</li>
-<li>Agreement between the finetuned model and the LLM was checked on a held-out set</li>
-</ul>
-</section>
-<section id="question-2-which-errors-would-a-teacher-flag" class="slide level2 smaller">
-<h2>Question 2: Which Errors Would a Teacher Flag?</h2>
-<ul>
-<li>The span model never sees grade level</li>
-<li>A small <strong>calibration layer</strong> is fit on top of it to adjust for grade</li>
-<li>Tested on a hybrid set:
-<ul>
-<li>A small hand-annotated sample from four grades</li>
-<li>Additional essays labeled by an LLM judge anchored on the human spans</li>
-</ul></li>
-<li>Results are reported for each part separately and combined</li>
-</ul>
-</section>
 <section>
 <section id="additional-sig-updates-calls-for-participation" class="title-slide slide level1 center">
 <h1>Additional SIG Updates &amp; Calls for Participation</h1>
